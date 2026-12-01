@@ -1224,6 +1224,19 @@
   memo:
     - '데모：<a target="_blank" href="/resources/2021-01-find-quotes-demo.html">동의보감-황제내경소문 텍스트 인용 탐색</a>'
 
+- noo: "05"
+  category: "발표"
+  title: 한의학 고문헌 텍스트에서의 인용문 추정과 탐색：동의보감–황제내경소문 데모
+  titleEn: "Detecting Local Text Reuse in the Text of East Asian Traditional Medicine: Demo"
+  ref: "/resources/2021-01-find-quotes-demo.html"
+  year: "2021"
+  author: 오준호
+  published:
+    by: Online Demo
+  summary: "동의보감과 황제내경소문 사이의 텍스트 인용 관계를 인터랙티브하게 탐색하는 웹 데모."
+  memo:
+    - '관련 논문：<a href="/papers/2021-01">한의학 고문헌 텍스트에서의 인용문 추정과 탐색</a>'
+
 - noo: "02"
   category: "논문"
   title: 조선 후기 의학의 표면과 이면：의학 지식 체계를 중심으로
@@ -1262,19 +1275,6 @@
   published:
     by: 세종대왕기념사업회
     date: "2021-12-30"
-
-- noo: "05"
-  category: "발표"
-  title: 동의보감-황제내경소문 텍스트 인용 탐색 (데모)
-  titleEn: Detecting Local Text Reuse (Demo)
-  ref: "/resources/2021-01-find-quotes-demo.html"
-  year: "2021"
-  author: 오준호
-  published:
-    by: Online Demo
-  summary: "동의보감과 황제내경소문 사이의 텍스트 인용 관계를 인터랙티브하게 탐색하는 웹 데모."
-  memo:
-    - '관련 논문：<a href="/papers/2021-01">한의학 고문헌 텍스트에서의 인용문 추정과 탐색</a>'
 
 # 2022
 

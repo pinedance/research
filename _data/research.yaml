@@ -1220,6 +1220,9 @@
     vol: "34(1)"
     page: "37-45"
   summary: "한의학 고문헌 텍스트에서 인용문을 자동으로 탐색해 보자."
+  # demo artifact source: ~/Labs/Archive/demo/exp-find-quotes/동의보감-황제내경소문-텍스트-인용.html
+  memo:
+    - '데모：<a target="_blank" href="/resources/2021-01-demo.html">동의보감-황제내경소문 텍스트 인용 탐색</a>'
 
 - noo: "02"
   category: "논문"
